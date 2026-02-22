@@ -1,53 +1,52 @@
-# AI Remix Studio
+---
 
-Streamlit app to analyze uploaded audio, detect mood, generate remix audio, and download output.
+# 🎵 AI Music Remix & Mood Generator
 
-## Local Run
+An AI-powered web application that analyzes songs, detects mood, and generates AI-based music remixes based on user-selected emotions. The project allows users to explore music creativity without needing advanced music production skills.
 
-1. Create and activate venv
+🌐 **Live App:** [https://ai-music-remix-mood-generator.streamlit.app/](https://ai-music-remix-mood-generator.streamlit.app/)
 
-```powershell
-python -m venv venv
-.\venv\Scripts\Activate.ps1
+---
+
+## 🚀 Features
+
+* Upload audio files (.mp3 / .wav)
+* Detect mood from music
+* Generate AI-based remix based on selected mood
+* Extract audio features like tempo and energy
+* Simple interactive web interface
+
+---
+
+## 🛠️ Tech Stack
+
+* Python
+* Streamlit
+* Librosa (audio analysis)
+* Hugging Face API
+* NumPy
+
+---
+
+## ▶️ Run Locally (Optional)
+
 ```
-
-2. Install dependencies
-
-```powershell
 pip install -r requirements.txt
-```
-
-3. Add environment variable in `.env`
-
-```env
-HF_TOKEN=your_huggingface_token_here
-```
-
-4. Run app
-
-```powershell
 streamlit run app.py
 ```
 
-## Deploy (Streamlit Community Cloud)
+---
 
-1. Push this project to a GitHub repository.
-2. Go to https://share.streamlit.io and sign in with GitHub.
-3. Click **New app** and select:
-   - Repo: your repository
-   - Branch: main
-   - Main file path: `app.py`
-4. Open **Advanced settings** -> **Secrets** and add:
+## 🎓 Internship Project
 
-```toml
-HF_TOKEN = "your_huggingface_token_here"
-```
+This project was developed as part of an AI/ML internship under **IBM SkillsBuild**.
 
-5. Click **Deploy**.
+---
 
-After deployment, anyone with the app URL can upload audio, generate a remix, play it, and download it.
+## 👩‍💻 Author
 
-## Notes
+Meghana .S.A.
 
-- If cloud generation fails or HF token is missing, app falls back to local remix generation.
-- Do not commit `.env` with real tokens.
+Engineering Student — AI/ML Enthusiast
+
+---
